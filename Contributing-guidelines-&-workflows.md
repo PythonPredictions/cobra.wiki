@@ -1,6 +1,6 @@
 General remarks
 ---------------
-- Make sure to follow the *PEP 8* styleguide if you make any changes to cobra. 
+- Make sure to follow the *PEP 8* styleguide if you make any changes to cobra (we use _pycodestyle_ linter)
 - You should also write or modify unit test for your changes.
 - We are using templates when submitting PR or Issue, please follow them
 - Make sure you add Issue number with # to the commit message
