@@ -2,5 +2,5 @@
 This wiki gives a brief intro to Cobra developemnt, how we work and any other tips and tricks.
 
 ## Developer documentation
-- [Contributing guidelines & workflows](https://github.com/PythonPredictions/cobra/wiki/Contributing)
+- [Contributing guidelines & workflows](https://github.com/PythonPredictions/cobra/wiki/Contributing-guidelines-&-workflows)
 - [Terminilogy](https://github.com/PythonPredictions/cobra/wiki/Terminilogy)
