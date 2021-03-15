@@ -1,11 +1,11 @@
 General remarks
 ---------------
-- Make sure to follow the *PEP 8* styleguide if you make any changes to cobra (we use _pycodestyle_ linter)
+- Make sure to follow the *PEP 8* styleguide if you make any changes to cobra (we use _pycodestyle_ linter).
 - You should also write or modify unit test for your changes.
-- We are using templates when submitting PR or Issue, please follow them
-- Make sure you add Issue number with # to the commit message
-- For versioning, we are following the rules of [semantic versioning](https://semver.org/)
-- We are following [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+- We are using templates when submitting PR or Issue, please follow them.
+- Make sure you add Issue number with # to the commit message.
+- For versioning, we are following the rules of [semantic versioning](https://semver.org/).
+- We are following [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 
 Contribution from outside of Python Prediction
 ----------------------------------------------
@@ -22,10 +22,11 @@ The preferred way to contribute to cobra is to fork the main repository on GitHu
 
 Contribution from our team members
 ----------------------------------
-- Pull latest version of development branch to your local repository
-- Create a feature branch from the develop branch (follow the correct naming)
-- Push your feature branch to the remove and request pull request (PR)
+- Pull latest version of development branch to your local repository.
+- Create a feature branch from the develop branch (follow the correct naming).
+- Push your feature branch to the remove and request pull request (PR).
 - PR has to have at least one reviewer. Once your PR has been approved, your work is done.
+- After, the feature branch can be deleted.
 
 
 
