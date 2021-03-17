@@ -37,6 +37,10 @@ Release workflow
 - After PR is approved, we tag the version as a release
 - Automated CI pipeline will build and release the packgae on pip (To Be Done)
 
+GitHub actions
+----------------
+- `development_CI.yaml` - runs pylint and pytest whenever we push to `develop`
+
 
 Sources
 - [1] https://stackoverflow.com/questions/14168677/merge-development-branch-with-master
