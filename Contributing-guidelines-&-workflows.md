@@ -18,7 +18,7 @@ The preferred way to contribute to cobra is to fork the main repository on GitHu
 - Once you are in the folder, execute ``pip install --editable .``.
 - Create a *feature branch* to do your development.
 - Once you are finished developing, you can create a *pull request* from your fork (see `this guide <https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork>`__ for detailed instructions).
-- To avoid duplicating work, it is highly recommended that you search through the issue tracker and/or the PR list. If in doubt, you can always reach out to us through email (cobra@pythonpredictions.com)
+- To avoid duplicating work, it is highly recommended that you search through the issue tracker and/or the PR list. If in doubt, you can always reach out to us through email (cobra@pythonpredictions.com).
 
 Contribution from our team members
 ----------------------------------
@@ -32,14 +32,14 @@ Contribution from our team members
 
 Release workflow
 ----------------
-- Once we finish our milestone (has name of next release), we will create a release
-- Before merging develop into master branch, it is recommended to first merge master into branch to avoid polluting master branch [1]
-- After PR is approved, we tag the version as a release
-- Automated CI pipeline will build and release the packgae on pip (To Be Done)
+- Once we finish our milestone (has name of next release), we will create a release.
+- Before merging develop into master branch, it is recommended to first merge master into branch to avoid polluting master branch [1].
+- After PR is approved, we tag the version as a release.
+- Automated CI pipeline will build and release the packgae on pip (TODO).
 
 GitHub actions
 ----------------
-- `development_CI.yaml` - runs pylint and pytest whenever we push to `develop`
+- `development_CI.yaml` - runs pylint and pytest whenever we push to `develop`.
 
 
 Sources
