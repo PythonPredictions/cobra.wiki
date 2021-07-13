@@ -35,7 +35,7 @@ Release workflow
 - Once we finish our milestone (has name of next release), we will create a release.
 - Before merging develop into master branch, it is recommended to first merge master into branch to avoid polluting master branch [1].
 - After PR is approved, we tag the version as a release.
-- GitHub Actions pipeline will build and release the package on [pip](https://docs.github.com/en/actions/guides/building-and-testing-python#publishing-to-package-registries).
+- GitHub Actions pipeline will build and release the package on [pip](https://docs.github.com/en/actions/guides/building-and-testing-python#publishing-to-package-registries). Our PyPI account is `python-admin` (see our internal wiki for access)
 - [Manual release](https://packaging.python.org/tutorials/packaging-projects/) is also an option.
 
 GitHub actions
