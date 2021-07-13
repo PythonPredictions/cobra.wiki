@@ -1,6 +1,6 @@
 General remarks
 ---------------
-- Make sure to follow the *PEP 8* styleguide if you make any changes to cobra (we use _pylint_ linter).
+- Make sure to follow the *PEP 8* styleguide if you make any changes to cobra (we plan use _black_ linter).
 - You should also write or modify unit test for your changes.
 - We are using templates when submitting PR or Issue, please follow them.
 - Make sure you add Issue number with # to the commit message.
@@ -35,7 +35,8 @@ Release workflow
 - Once we finish our milestone (has name of next release), we will create a release.
 - Before merging develop into master branch, it is recommended to first merge master into branch to avoid polluting master branch [1].
 - After PR is approved, we tag the version as a release.
-- Automated CI pipeline will build and release the packgae on pip (TODO).
+- GitHub Actions pipeline will build and release the package on [pip](https://docs.github.com/en/actions/guides/building-and-testing-python#publishing-to-package-registries).
+- [Manual release](https://packaging.python.org/tutorials/packaging-projects/) is also an option.
 
 GitHub actions
 ----------------
