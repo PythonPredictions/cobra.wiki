@@ -1,6 +1,6 @@
 General remarks
 ---------------
-- Make sure to follow the *PEP 8* styleguide if you make any changes to Cobra (we plan use _black_ linter).
+- Make sure to follow the *PEP 8* styleguide if you make any changes to Cobra (we plan use the Black linter).
 - You should also write or modify unit test for your changes.
 - We are using templates when submitting PR or Issue, please follow them.
 - Make sure you add Issue number with # to the commit message.
@@ -31,14 +31,11 @@ Contribution from our team members
 Release workflow
 ----------------
 - Once we finish our milestone (has name of next release), we will create a release.
-- Before merging develop into master branch, it is recommended to first merge master into the develop branch to avoid polluting the master branch [1].
+- Before merging develop into master branch, it is recommended to first merge master into the develop branch to avoid polluting the master branch (see [explanation](https://stackoverflow.com/questions/14168677/merge-development-branch-with-master)).
 - After PR is approved, we tag the version as a release.
 - GitHub Actions pipeline will build and release the package on [pip](https://docs.github.com/en/actions/guides/building-and-testing-python#publishing-to-package-registries). Our PyPI account is `python-admin` (see our internal company wiki for access).
 - [Manual release](https://packaging.python.org/tutorials/packaging-projects/) is also an option.
 
-GitHub actions
+GitHub Actions
 ----------------
 - `development_CI.yaml` - runs Pylint and pytest whenever we push to `develop`.
-
-Sources
-- [1] https://stackoverflow.com/questions/14168677/merge-development-branch-with-master
