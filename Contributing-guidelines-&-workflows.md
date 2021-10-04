@@ -7,8 +7,8 @@ General remarks
 - For versioning, we are following the rules of [semantic versioning](https://semver.org/).
 - We are following [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 
-Contribution from outside of Python Prediction
-----------------------------------------------
+Contribution from outside of Python Predictions
+-----------------------------------------------
 
 The preferred way to contribute to Cobra is to fork the main repository on GitHub, then submit a "pull request" (PR). The first step is to get a local development copy by installing Cobra from source through the following steps:
 
