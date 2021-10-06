@@ -2,8 +2,8 @@ General remarks
 ---------------
 - Make sure to follow the *PEP 8* styleguide if you make any changes to Cobra (we plan use the Black linter).
 - You should also write or modify unit test for your changes.
-- We are using templates when submitting PR or Issue, please follow them.
-- Make sure you add Issue number with # to the commit message.
+- We are using templates when submitting a PR or Issue, please follow them.
+- Make sure you add the Issue number with # to the commit message.
 - For versioning, we are following the rules of [semantic versioning](https://semver.org/).
 - We are following [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 
