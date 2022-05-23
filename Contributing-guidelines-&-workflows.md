@@ -24,7 +24,7 @@ Contribution from our team members
 ----------------------------------
 - Pull latest version of development branch to your local repository.
 - Create a feature branch from the develop branch (follow the correct naming).
-- Push your feature branch to the remove and request pull request (PR).
+- Push your feature branch to the remote and request pull request (PR).
 - PR has to have at least one reviewer. Once your PR has been approved, your work is done.
 - After, the feature branch can be deleted.
 
