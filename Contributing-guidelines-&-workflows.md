@@ -5,7 +5,7 @@ General remarks
 - We are using templates when submitting a PR or Issue, please follow them.
 - Make sure you add the Issue number with # to the commit message.
 - For versioning, we are following the rules of [semantic versioning](https://semver.org/).
-- We are following [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
+- We are following the [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).
 
 Contribution from outside of Python Predictions
 -----------------------------------------------
@@ -23,7 +23,7 @@ The preferred way to contribute to Cobra is to fork the main repository on GitHu
 Contribution from our team members
 ----------------------------------
 - Pull latest version of development branch to your local repository.
-- Create a feature branch from the develop branch (follow the correct naming).
+- Create a feature branch from the **develop** branch (follow the correct naming).
 - Push your feature branch to the remote and request pull request (PR).
 - PR has to have at least one reviewer. Once your PR has been approved, your work is done.
 - After, the feature branch can be deleted.
